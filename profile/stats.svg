@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Guillaume Sainthillier&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 15, Total Commits  (last year) : 4084, Total PRs: 1723, Total Issues: 86, Contributed to (last year): 66</desc>
+        <desc id="descId">Total Stars Earned: 15, Total Commits  (last year) : 4100, Total PRs: 1727, Total Issues: 86, Contributed to (last year): 66</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 75.71589130607192;
+        stroke-dashoffset: 75.71586933387309;
       }
     }
   
